@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti 🖤</title>
+    <link rel="stylesheet" href="css/style-index.css">
+</head>
+<body>
+
+    <!-- Capa de transición para navegación suave -->
+    <div id="transition"></div>
+
+    <div id="page-content">
+        <nav class="navbar">
+            <a href="index.html">Inicio 🖤</a>
+            <a href="cartas.html">Cartas 💌</a>
+            <a href="recuerdos.html">Recuerdos 📸</a>
+        </nav>
+
+        <!-- PANTALLA DE ENTRADA -->
+        <div id="intro">
+            <div class="intro-content">
+                <p>He preparado algo para ti...</p>
+                <button onclick="enterPage()">Entrar con música 🎵</button>
+            </div>
+        </div>
+
+        <!-- CANVAS PARA EFECTOS (Partículas/Corazones) -->
+        <canvas id="canvas-bg"></canvas>
+
+        <!-- CONTENIDO PRINCIPAL (Oculto al inicio) -->
+        <section id="inicio" style="display: none;">
+            <div class="hero">
+                <h1 class="fade">Para ti 🖤</h1>
+                <p class="fade delay">
+                    Esto no es solo una página…<br>
+                    es un lugar donde vive todo lo que siento por ti 💖
+                </p>
+                <p class="fade delay2">
+                    Todo empezó con una película… 🎬<br>
+                    pero nunca imaginé que terminaría encontrándote a ti.
+                </p>
+                <button class="btn" onclick="navigation('cartas.html')">Comenzar 💌</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- AUDIO -->
+    <audio id="bg-music" loop>
+        <source src="Te lo prometo.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script-index.js"></script>
+</body>
+</html>

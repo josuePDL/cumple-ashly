@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuerdos 💖</title>
+    <link rel="stylesheet" href="css/style-recuerdos.css">
+</head>
+<body>
+
+<div id="transition"></div>
+
+<div id="page-content">
+    <nav class="navbar">
+        <a href="index.html">Inicio 🖤</a>
+        <a href="cartas.html">Cartas 💌</a>
+        <a href="recuerdos.html">Recuerdos 📸</a>
+    </nav>
+
+    <canvas id="hearts-bg"></canvas>
+
+    <!-- CONTENIDO -->
+    <section class="main-content">
+        <h2 class="fade">📸 Nuestros Recuerdos</h2>
+
+        <div class="mensaje fade">
+            Este no fue solo un día…<br><br>
+            fue un momento lleno de personas que te aman 💖<br><br>
+            y ahora puedes volver a él siempre que quieras 🖤
+        </div>
+
+        <!-- GALERIA (Google Drive) -->
+        <div class="fade iframe-container">
+            <iframe 
+                src="https://drive.google.com/embeddedfolderview?id=1PLfFHGF47VGG8JId-PjZl7_gmyeYtXQmwUf1Ojjp30PhovxDCjCjaa2CEo2sIACupLmvUGYc#grid" 
+    style="width:100%; height:500px; border:0; border-radius: 15px;">
+            </iframe>
+        </div>
+
+        <!-- SUBIR FOTOS -->
+        <div class="fade">
+            <p>¿Tienes más fotos de ese día?</p>
+            <a href="https://forms.gle/VJ2En7aFBrVSwfTj8" target="_blank">
+                <button class="btn">Sube tus fotos 📸</button>
+            </a>
+        </div>
+
+        <!-- SECCIÓN SECRETOS -->
+        <div class="fade">
+            <button class="btn" onclick="mostrarSecreto()">Descubrir algo más 💌</button>
+            <div id="secreto" class="mensaje oculto">
+                Si estás leyendo esto…<br><br>
+                es porque llegaste hasta el final 🖤<br><br>
+                y quiero que sepas algo…<br><br>
+                no fue casualidad encontrarte.<br><br>
+                eres de las mejores cosas que me han pasado 💖
+            </div>
+        </div>
+
+        <!-- MENSAJE FINAL -->
+        <div class="fade">
+            <button class="btn" onclick="modoFinal()">Último mensaje 🖤</button>
+            <div id="final" class="mensaje oculto final-text">
+                Después de todo esto…<br><br>
+                solo quiero decirte algo simple:<br><br>
+                me haces feliz 💖<br><br>
+                y si pudiera elegir otra vez…<br><br>
+                te elegiría a ti, siempre 🖤
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Hecho con amor por ti 🖤
+    </footer>
+</div>
+
+<audio id="bg-music" loop>
+    <source src="Te lo prometo.mp3" type="audio/mpeg">
+</audio>
+
+<script src="JS/script-recuerdos.js"></script>
+</body>
+</html>

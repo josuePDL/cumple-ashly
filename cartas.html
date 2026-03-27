@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra historia 💌</title>
+    <link rel="stylesheet" href="css/style-cartas.css">
+</head>
+<body>
+
+    <div id="transition"></div>
+
+    <div id="page-content">
+        <nav class="navbar">
+            <a href="index.html">Inicio 🖤</a>
+            <a href="cartas.html">Cartas 💌</a>
+            <a href="recuerdos.html">Recuerdos 📸</a>
+        </nav>
+
+        <canvas id="hearts-bg"></canvas>
+
+        <section class="main-content">
+            <h2>💌 Nuestra historia</h2>
+
+            <div class="contenedor">
+                <div class="carta" onclick="abrirCarta(this)">
+                    <div class="tapa">Carta 1 🖤</div>
+                    <div class="contenido">
+                        Hoy no es solo tu cumpleaños…<br><br>
+                        es un recordatorio de lo mucho que significas.<br><br>
+                        No solo para mí… sino para todos 💖
+                    </div>
+                </div>
+
+                <div class="carta" onclick="abrirCarta(this)">
+                    <div class="tapa">Carta 2 🎬</div>
+                    <div class="contenido">
+                        Todo empezó con una película…<br><br>
+                        pero nunca imaginé que terminaría encontrándote a ti.
+                    </div>
+                </div>
+
+                <div class="carta" onclick="abrirCarta(this)">
+                    <div class="tapa">Carta 3 🐾</div>
+                    <div class="contenido">
+                        Eres la persona que ayuda incluso cuando nadie te lo pide…<br><br>
+                        y eso te hace increíble.
+                    </div>
+                </div>
+
+                <div class="carta" onclick="abrirCarta(this)">
+                    <div class="tapa">Carta 4 🖤</div>
+                    <div class="contenido">
+                        A veces pareces fuerte…<br><br>
+                        pero yo sé quién eres realmente 💜
+                    </div>
+                </div>
+
+                <div class="carta especial" onclick="abrirCarta(this)">
+                    <div class="tapa">Carta Final 💖</div>
+                    <div class="contenido">
+                        No estabas buscando un lugar…<br><br>
+                        estabas llegando a mí.<br><br>
+                        Y yo… nunca he dejado de esperarte 🖤
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-siguiente" onclick="navigation('recuerdos.html')">
+                Ver recuerdos 📸
+            </button>
+        </section>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="Te lo prometo.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script-cartas.js"></script>
+</body>
+</html>
